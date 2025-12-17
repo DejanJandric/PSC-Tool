@@ -1,4 +1,6 @@
-# PSC Tool - Password Strength Checker 🛡️
+<div align="center">
+  <h1>PSC Tool - Password Strength Checker 🛡️</h1>
+</div>
 
 Simple and colorful Python tool to help people understand how strong their passwords actually are. It breaks down the complexity of your password and gives you a realistic estimate of how long it would take for a hacker to crack it using different attack methods.
 
@@ -22,12 +24,12 @@ Simple and colorful Python tool to help people understand how strong their passw
 
 **1. Clone the repository** (or download the script):
 
-   git clone 
+git clone https://github.com/DejanJandric/PSC-Tool
 
 
 **2. Install dependencies**
 
- pip install colorama
+pip install colorama
 
 **3. Run the tool**
 
@@ -48,8 +50,6 @@ python psc_tool.py
 ## LIVE DEMO 
 
 <img width="1105" height="621" alt="ExampleTEST" src="https://github.com/user-attachments/assets/f29af723-856b-4674-b659-55240d9f900a" />
-
-
 
 
 ## Badges
